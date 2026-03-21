@@ -1,2 +1,3 @@
-# lite-security-scanner-8tr3
-A security vulnerability scanner for modern development workflows
+# Lite Security Scanner 8Tr3
+
+A security vulnerability scanner for modern development workflows.
